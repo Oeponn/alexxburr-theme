@@ -9,12 +9,6 @@
    {%- assign image_size = '600x' -%}
    "logo": "{{ settings.social_logo | img_url: image_size }}",
    {% endif %}
-   "contactPoint": {
-     "@type": "ContactPoint",
-     "contactType": "customer support",
-     "telephone": "+1-248-228-5162",
-     "url": "{{ routes.root_url }}"
-   },
    "sameAs": [
    	"{{ shop.url }}",
       {% if settings.facebook_url != blank %}"{{ settings.facebook_url }}",{% endif %}

@@ -32,8 +32,10 @@ was dropped; don't bring it back.)
 
 ## Contact
 
-- Instagram https://www.instagram.com/alexxburrrr/ or call/text
-  (248) 228-5162. The site's old name was Exhibit Y (exhibity.co); don't
+- Instagram https://www.instagram.com/alexxburrrr/ (and the contact page's
+  form). Alex's phone number was taken off the site on purpose (footer, door
+  menu, structured data, the Contact and Privacy pages); don't put a phone
+  number back. The site's old name was Exhibit Y (exhibity.co); don't
   reintroduce it. The only remaining trace is the permanent
   `exhibit-y-online.myshopify.com` store address, which can't change.
 
@@ -62,7 +64,7 @@ was dropped; don't bring it back.)
   `sections/predictive-search.liquid` through the Section Rendering API. Any
   form with `data-predictive-search="<results box id>"` gets it.
 - Footer: `sections/site-footer.liquid` + `assets/site-footer.css`. Ruled
-  three-cell grid (studio tagline, contact rows for Instagram / text / call,
+  three-cell grid (studio tagline, contact row for Instagram,
   `footer` menu as an index), then the "shore": a full-width Unsteady
   Oversteer wordmark standing in the black bottom bar, whose top edge is live
   water (`assets/site-footer.js`: spring-column wave sim with swell, spray,

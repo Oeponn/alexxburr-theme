@@ -39,23 +39,6 @@
             <span class="site-footer__arrow" aria-hidden="true">{%- render 'arrow-out' -%}</span>
           </a>
         </li>
-        {%- if section.settings.phone != blank -%}
-          {%- assign tel = section.settings.phone | remove: '(' | remove: ')' | remove: ' ' | remove: '-' | remove: '.' -%}
-          <li>
-            <a class="site-footer__row" href="sms:+1{{ tel }}">
-              <span class="site-footer__key">Text</span>
-              <span class="site-footer__value">{{ section.settings.phone | escape }}</span>
-              <span class="site-footer__arrow" aria-hidden="true">{%- render 'arrow-out' -%}</span>
-            </a>
-          </li>
-          <li>
-            <a class="site-footer__row" href="tel:+1{{ tel }}">
-              <span class="site-footer__key">Call</span>
-              <span class="site-footer__value">{{ section.settings.phone | escape }}</span>
-              <span class="site-footer__arrow" aria-hidden="true">{%- render 'arrow-out' -%}</span>
-            </a>
-          </li>
-        {%- endif -%}
       </ul>
     </div>
 
@@ -109,7 +92,7 @@
       "type": "text",
       "id": "note",
       "label": "Small note",
-      "default": "Inquiries by DM or text."
+      "default": "Inquiries by DM."
     },
     {
       "type": "text",
@@ -128,12 +111,6 @@
       "id": "instagram_handle",
       "label": "Instagram handle",
       "default": "@alexxburrrr"
-    },
-    {
-      "type": "text",
-      "id": "phone",
-      "label": "Phone (call / text)",
-      "default": "(248) 228-5162"
     },
     {
       "type": "link_list",

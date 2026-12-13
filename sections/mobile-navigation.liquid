@@ -67,11 +67,6 @@
         {%- if ig_url != blank -%}
           <li><a href="{{ ig_url }}" target="_blank" rel="noopener"><span>Instagram</span> {{ section.settings.instagram_handle | escape }} {% render 'arrow-out' %}</a></li>
         {%- endif -%}
-        {%- if section.settings.phone != blank -%}
-          {%- assign tel = section.settings.phone | remove: '(' | remove: ')' | remove: ' ' | remove: '-' | remove: '.' -%}
-          <li><a href="sms:+1{{ tel }}"><span>Text</span> {{ section.settings.phone | escape }} {% render 'arrow-out' %}</a></li>
-          <li><a href="tel:+1{{ tel }}"><span>Call</span> {{ section.settings.phone | escape }} {% render 'arrow-out' %}</a></li>
-        {%- endif -%}
         {%- if shop.customer_accounts_enabled -%}
           {%- if customer -%}
             <li><a href="{{ routes.account_url }}"><span>Account</span> {{ 'layout.mobile_nav.account' | t }} &#8594;</a></li>
@@ -105,12 +100,6 @@
       "id": "instagram_handle",
       "label": "Instagram handle",
       "default": "@alexxburrrr"
-    },
-    {
-      "type": "text",
-      "id": "phone",
-      "label": "Phone (call / text)",
-      "default": "(248) 228-5162"
     }
   ]
 }
