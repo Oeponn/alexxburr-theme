@@ -26,9 +26,16 @@ was dropped; don't bring it back.)
   (or `shopify theme dev`) before pushing to `main`.
 - Store data (pages, redirects, etc.) can be changed with
   `shopify store execute --store exhibit-y-online.myshopify.com` (Admin GraphQL;
-  add `--allow-mutations` for writes). Auth: `shopify store auth`.
+  add `--allow-mutations` for writes). Auth (Shopify CLI 5.x needs the
+  scopes listed; the 3.x login doesn't carry over):
+  `shopify store auth --store exhibit-y-online.myshopify.com --scopes write_online_store_pages,write_online_store_navigation,write_products,write_inventory,write_publications,write_files,read_locations`.
+  Add a scope there if a query is refused with ACCESS_DENIED (e.g.
+  `read_users` for staff).
 - `config/settings_data.json` is rewritten by the theme editor; keep edits to it
   small.
+- The store is on Shopify's Pause and Build plan: checkout is off, but the
+  admin, theme editing and the CLI all work. It allows one staff user;
+  collaborator (Partner) accounts don't count toward that.
 
 ## Contact
 
